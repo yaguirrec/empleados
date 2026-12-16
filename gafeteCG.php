@@ -27,8 +27,8 @@
         }
         .gafete {
             position: relative;
-            width: 8.5cm;
-            height: 16.5cm;
+            width: 8.7cm;
+            height: 18.5cm;
             overflow: hidden;
             background-repeat: no-repeat;
             background-size: 100% 100%;
@@ -55,8 +55,8 @@
         }
         #empNombre {
             position: absolute;
-            left: 1.93cm;
-            top: 2.05cm;
+            left: 1.9cm;
+            top: 2.35cm;
             width: 3.5cm;
             height: auto;
             font-size: 11.5px;
@@ -73,29 +73,29 @@
 
         #empNombre .renglon2 {
             display: block;
-            margin-left: -1.7cm;
+            margin-left: -1.75cm;
             white-space: nowrap;
         }
         #empIMSS {
-            left: 0.75cm;
-            top: 3.33cm;
+            left: 0.7cm;
+            top: 3.72cm;
             width: 6cm;
             height: 0.8cm;
             font-size: 13px;
         }
         #empClinica {
             left: 4.15cm;
-            top: 3.33cm;
+            top: 3.72cm;
             width: 6cm;
             height: 0.8cm;
             font-size: 13px;
         }
         .fotoContratista {
             position: absolute;
-            left: 5.35cm;
-            top: 1.17cm;
-            width: 3.05cm;
-            height: 2.59cm;
+            left: 5.45cm;
+            top: 1.25cm;
+            width: 3.1cm;
+            height: 2.9cm;
             z-index: 20;
             display: flex;
             align-items: center;
@@ -135,7 +135,7 @@
         #empCompania {
             position: absolute;
             left: 4.50cm;
-            top: 4.25cm;
+            top: 4.8cm;
             width: 4.65cm;
             height: 0.75cm;
             z-index: 15;
@@ -169,8 +169,8 @@
             }
             .gafete {
                 position: relative;
-                width: 8.5cm;
-                height: 16.5cm;
+                width: 8.7cm;
+                height: 18.5cm;
                 flex-shrink: 0;
                 overflow: hidden;
                 border: 1px solid #000;
