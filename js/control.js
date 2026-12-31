@@ -1993,8 +1993,12 @@ $('#txtCodigoPostalB2').on('blur', function() {
                     $('#lsegOnboarding').html('SDC');
                 }
 
-                if(rowInfo.sucursal === 'JAL' && rowInfo.planta.toLowerCase().includes('hella')){
-                    $('#btnGafeteC').removeClass('d-none');
+                if(rowInfo.sucursal === 'JAL' || rowInfo.sucursal === 'GTO' && rowInfo.planta.toLowerCase().includes('hella')){
+                    if(rowInfo.sucursal === 'JAL'){
+                        $('#btnGafeteC').removeClass('d-none');
+                    }else{
+                        $('#btnGafeteCG').removeClass('d-none');
+                    }
                 } else {
                     $('#btnGafeteC').addClass('d-none');
                 }
@@ -2187,6 +2191,10 @@ $('#txtCodigoPostalB2').on('blur', function() {
                     newTab.focus();
                 } else if (btnID == 'btnGafeteC'){
                     var url = siteurl + "gafeteC.php?emp=" + numero_nomina,
+                    newTab = window.open(url, '_blank');
+                    newTab.focus();
+                } else if (btnID == 'btnGafeteCG'){
+                    var url = siteurl + "gafeteCG.php?emp=" + numero_nomina,
                     newTab = window.open(url, '_blank');
                     newTab.focus();
                 }
